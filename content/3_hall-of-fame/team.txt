@@ -6,11 +6,15 @@ Headline: The Hall of Fame
 
 ----
 
-Blurb: Twenty years, dozens of men, and not one of them asked to be immortalised in a tutu. Here they are anyway. Current company up front, honorary members with their own shelf, alumni in the wings where they belong, and the choreographers who have spent two decades with their faces in their hands.
+Blurb: Twenty years, dozens of men, and not one of them asked to be immortalised in a tutu. For now, meet this year's company, the ones currently pressing tutus and testing patience. The alumni and honorary members are still on the books, waiting in the wings until we cycle back to them.
 
 ----
 
-Metadescription: Meet the Remarkable Men's Ballet: this year's company, the choreographers, an honorary mayor and the alumni who still have the tutu.
+Metadescription: Meet this year's Remarkable Men's Ballet company: the current dancers and the choreographer keeping them (almost) in line for the twentieth year.
+
+----
+
+Showalumni: false
 
 ----
 

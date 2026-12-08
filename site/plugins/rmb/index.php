@@ -225,11 +225,38 @@ function rmbCardType($page): string
     return $type === '' ? 'performer' : $type;
 }
 
+/**
+ * Current-members focus (Dec 2026).
+ * The Hall of Fame page has a "Show alumni" toggle (showAlumni, default off).
+ * While it is off, historic profiles (alumni, honorary members, former
+ * choreographers) are hidden from listings and the sitemap. Their pages stay
+ * published and reachable by direct URL.
+ */
+function rmbShowAlumni($team = null): bool
+{
+    $team = $team ?? page('hall-of-fame');
+    return $team ? $team->showAlumni()->toBool() : false;
+}
+
+function rmbIsListedPerson($person, $team = null): bool
+{
+    if (rmbShowAlumni($team)) {
+        return true;
+    }
+    return $person->isCurrent()->toBool() && !rmbIsHonorary($person);
+}
+
 function rmbSitemapXml(): string
 {
     $pages = site()->index()->published()->filter(function ($page) {
         $tpl = $page->intendedTemplate()->name();
-        return !in_array($tpl, ['error', 'photo'], true);
+        if (in_array($tpl, ['error', 'photo'], true)) {
+            return false;
+        }
+        if ($tpl === 'person' && !rmbIsListedPerson($page)) {
+            return false;
+        }
+        return true;
     });
 
     $lines = [

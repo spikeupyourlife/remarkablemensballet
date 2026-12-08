@@ -20,6 +20,11 @@ sections:
         type: textarea
         size: small
         default: Performers, choreographers, costume miracle-workers and the unsung heroes who keep the show on its toes.
+      showAlumni:
+        label: Show alumni and honorary members?
+        type: toggle
+        default: false
+        help: "Off: the Hall of Fame lists only current members and current choreographers. On: brings back the Alumni and Honorary shelves and former choreographers. Historic profiles are kept either way."
 
   current:
     headline: Current performers

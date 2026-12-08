@@ -5,6 +5,7 @@ $team = page('hall-of-fame');
 $story = page('our-story');
 $members = $team ? $team->children()->listed()->filterBy('showInList', true) : null;
 $company = $members ? $members->filter(fn($p) => $p->isCurrent()->toBool()) : null;
+$listedMembers = $members ? $members->filter(fn($p) => rmbIsListedPerson($p, $team)) : null;
 $nextShow = page('performances')?->children()->listed()
     ->filter(fn($p) => $p->showDate()->toDate() >= time())->sortBy('showDate', 'asc')->first();
 $press = page('press')?->children()->listed()->limit(10);
@@ -80,7 +81,7 @@ $press = page('press')?->children()->listed()->limit(10);
         <div class="tgrid">
             <?php foreach ($company as $person): ?><?php snippet('person-card', ['person' => $person]) ?><?php endforeach ?>
         </div>
-        <p class="section-cta"><a href="/hall-of-fame" class="btn btn--outline">The full Hall of Fame (<?= $members->count() ?> cards)</a></p>
+        <p class="section-cta"><a href="/hall-of-fame" class="btn btn--outline">The full Hall of Fame (<?= $listedMembers->count() ?> cards)</a></p>
     </div>
 </section>
 <?php endif ?>
