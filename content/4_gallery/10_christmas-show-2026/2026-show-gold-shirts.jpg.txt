@@ -1,0 +1,25 @@
+Template: image
+
+----
+
+Caption: Gold shirts, pointing at the heavens. Possibly for guidance.
+
+----
+
+Alt: The company in gold shirts on the Christmas Show stage, arms pointing skyward under the lights, December 2026
+
+----
+
+Credit: Remarkable Men's Ballet
+
+----
+
+Takenat: 2026-12-06 10:56:20
+
+----
+
+Iscover: false
+
+----
+
+Sort: 1

@@ -62,6 +62,10 @@ return [
                 'action'  => fn ($rest) => go($keepChild ? $to . '/' . $rest : $to, 301),
             ];
         }
+        // Spelling fixes (Dec 2026): old profile slugs 301 to the corrected ones.
+        foreach (['shaun-drader' => 'sean-drader', 'paul-robinson' => 'paul-robertson'] as $from => $to) {
+            $routes[] = ['pattern' => 'hall-of-fame/' . $from, 'action' => fn () => go('hall-of-fame/' . $to, 301)];
+        }
         return $routes;
     })(),
 

@@ -1,4 +1,4 @@
-Title: Shaun Drader
+Title: Sean Drader
 
 ----
 
@@ -50,4 +50,4 @@ Customlinklabel:
 
 ----
 
-Metadescription: Shaun Drader, Remarkable Men's Ballet performer.
+Metadescription: Sean Drader, Remarkable Men's Ballet performer.

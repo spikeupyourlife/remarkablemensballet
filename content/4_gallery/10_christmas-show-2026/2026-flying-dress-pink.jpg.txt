@@ -1,0 +1,25 @@
+Template: image
+
+----
+
+Caption: Pink, billowing, unafraid.
+
+----
+
+Alt: A dancer sweeps a long pink flying dress across a grassy field, mountains and cloud behind
+
+----
+
+Credit: Remarkable Men's Ballet
+
+----
+
+Takenat: 2026-12-06 15:25:26
+
+----
+
+Iscover: false
+
+----
+
+Sort: 2

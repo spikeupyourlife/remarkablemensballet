@@ -26,6 +26,10 @@ RewriteRule ^site/(.*) index.php [L]
 # Block direct access to Kirby and the Panel sources
 RewriteRule ^kirby/(.*) index.php [L]
 
+# Block build scripts, research notes and the retired app (repo-only folders)
+RewriteRule ^(scripts|research|legacy|vendor)(/|$) index.php [L]
+RewriteRule ^README\.md$ index.php [L]
+
 # Make site links work
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d

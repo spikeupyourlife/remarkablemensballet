@@ -42,12 +42,42 @@ $press = page('press')?->children()->listed()->limit(10);
 
 <section class="showbar" aria-label="Christmas Show 2026">
     <div class="showbar__track">
-        <p class="showbar__eyebrow">Confirmed · Year 20</p>
-        <p class="showbar__what"><strong>Confirmed: the Remarkable Men's Ballet returns for the 20th Christmas Show, December 2026.</strong> Tutus have been pressed. Dignity has not. Catch us Sat 5 Dec (3pm) and Sun 6 Dec (1pm and 5pm).</p>
+        <p class="showbar__eyebrow">That's a wrap · Year 20</p>
+        <p class="showbar__what"><strong>That's a wrap on year twenty.</strong> Thanks, Queenstown, for having us at the 20th Christmas Show on 5 and 6 December 2026. The shirts are at the dry cleaner. Dignity is beyond repair. <a href="#the-evidence">Watch the routine</a>.</p>
         <a class="btn btn--primary btn--sm" href="/join" data-confetti>Season 21 recruits wanted</a>
         <a class="showbar__men" href="https://christmasshow.co.nz" rel="noopener">christmasshow.co.nz →</a>
     </div>
 </section>
+
+<?php
+// 2026 show reel and stills (Dec 2026). Pulls from the Gallery album, so the Panel stays the source of truth.
+$show2026 = page('gallery/christmas-show-2026');
+$reelCover = $show2026 ? $show2026->cover()->toFile() : null;
+$stills = $show2026 ? $show2026->files()->template('image')->filter(fn($f) => !$reelCover || $f->id() !== $reelCover->id())->sortBy('sort', 'asc')->limit(2) : null;
+?>
+<?php if ($show2026 && $show2026->videos()->count()): ?>
+<section class="showreel" id="the-evidence" aria-label="Christmas Show 2026 on film">
+    <div class="showreel__inner">
+        <header class="section-head">
+            <p class="eyebrow">Christmas Show 2026 · Year twenty</p>
+            <h2 class="display">The evidence</h2>
+            <p class="section-head__blurb">Twenty years in, still pointing at the ceiling with total conviction. Here is the whole routine, front-on, for anyone who blinked.</p>
+        </header>
+        <?php snippet('show-reel', ['album' => $show2026]) ?>
+        <?php if ($stills && $stills->count()): ?>
+        <div class="showreel__stills">
+            <?php foreach ($stills as $still): ?>
+                <a class="showreel__still<?= $still->isPortrait() ? ' showreel__still--tall' : '' ?>" href="<?= $show2026->url() ?>">
+                    <img src="<?= $still->resize(1200, 1200, 80)->url() ?>" alt="<?= $still->alt()->or($show2026->title())->escape() ?>" width="<?= $still->resize(1200, 1200)->width() ?>" height="<?= $still->resize(1200, 1200)->height() ?>" loading="lazy">
+                    <?php if ($still->caption()->isNotEmpty()): ?><span class="showreel__cap"><?= $still->caption()->escape() ?></span><?php endif ?>
+                </a>
+            <?php endforeach ?>
+        </div>
+        <?php endif ?>
+        <p class="section-cta"><a href="<?= $show2026->url() ?>" class="btn btn--outline">The 2026 album</a></p>
+    </div>
+</section>
+<?php endif ?>
 
 <section class="split">
     <div class="split__inner">

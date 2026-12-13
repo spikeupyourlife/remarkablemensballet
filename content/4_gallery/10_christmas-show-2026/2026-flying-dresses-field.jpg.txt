@@ -1,0 +1,25 @@
+Template: image
+
+----
+
+Caption: The flying dresses get some air.
+
+----
+
+Alt: Dancers trail long, brightly coloured flying dresses across a wide green field below the mountains
+
+----
+
+Credit: Remarkable Men's Ballet
+
+----
+
+Takenat: 2026-12-06 22:03:19
+
+----
+
+Iscover: false
+
+----
+
+Sort: 3

@@ -7,15 +7,15 @@
     <?php $meta = rmbMetaDescription($page); $canonical = rmbCanonical($page); ?>
     <meta name="description" content="<?= $meta->escape() ?>">
 
-    <meta property="og:title" content="<?= $page->title()->escape() ?>">
+    <meta property="og:title" content="<?= $page->isHomePage() ? $site->title()->escape() : $page->title()->escape() ?>">
     <meta property="og:description" content="<?= $meta->escape() ?>">
     <meta property="og:type" content="website">
     <meta property="og:url" content="<?= htmlspecialchars($canonical, ENT_QUOTES, 'UTF-8') ?>">
     <meta property="og:site_name" content="<?= $site->title()->escape() ?>">
     <meta property="og:locale" content="en_NZ">
-    <?php $ogImage = $site->ogImage()->toFile() ?? $page->images()->first() ?? page('home')?->images()->first(); ?>
+    <?php $ogImage = $site->ogImage()->toFile() ?? ($page->intendedTemplate()->name() === 'album' ? $page->cover()->toFile() : null) ?? $page->images()->first() ?? page('home')?->images()->first(); ?>
     <?php if ($ogImage): ?>
-        <meta property="og:image" content="<?= htmlspecialchars(rmbAbsoluteUrl($ogImage->crop(1200, 630)->url()), ENT_QUOTES, 'UTF-8') ?>">
+        <meta property="og:image" content="<?= htmlspecialchars(rmbAbsoluteUrl($ogImage->thumb(['width' => 1200, 'height' => 630, 'crop' => true, 'format' => 'jpg', 'quality' => 85])->url()), ENT_QUOTES, 'UTF-8') ?>">
         <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
         <meta name="twitter:card" content="summary_large_image">
     <?php endif ?>

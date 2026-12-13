@@ -56,6 +56,8 @@ dist/
 /content/**/*.mov
 /content/**/*.m4v
 /content/**/*.webm
+# ...except the 2026 show reel (16 MB, self-hosted on the Home page)
+!/content/4_gallery/10_christmas-show-2026/show-reel.mp4
 
 # Review-phase Basic Auth file (deployed via zip only)
 /.htpasswd

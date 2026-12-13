@@ -265,8 +265,8 @@ MD,
     ],
 
     [
-        'slug' => 'shaun-drader',
-        'title' => 'Shaun Drader',
+        'slug' => 'sean-drader',
+        'title' => 'Sean Drader',
         'stageName' => '',
         'personType' => 'performer',
         'role' => 'Performer · Queenstown Police',
@@ -281,7 +281,7 @@ MD,
         'performingUntil' => '',
         'isCurrent' => true,
         'featured' => false,
-        'metaDescription' => 'Shaun Drader, Queenstown police constable and Remarkable Men\'s Ballet performer.',
+        'metaDescription' => 'Sean Drader, Queenstown police constable and Remarkable Men\'s Ballet performer.',
     ],
 
     // ─── Spike's added list (years TBC) ──────────────────────────────────────
@@ -364,8 +364,8 @@ MD,
     ],
 
     [
-        'slug' => 'paul-robinson',
-        'title' => 'Paul Robinson',
+        'slug' => 'paul-robertson',
+        'title' => 'Paul Robertson',
         'stageName' => '',
         'personType' => 'performer',
         'role' => 'Performer',
@@ -374,7 +374,7 @@ MD,
         'performingUntil' => '',
         'isCurrent' => true,
         'featured' => false,
-        'metaDescription' => 'Paul Robinson, Remarkable Men\'s Ballet performer.',
+        'metaDescription' => 'Paul Robertson, Remarkable Men\'s Ballet performer.',
     ],
 
     [
@@ -641,7 +641,7 @@ const CURRENT_COMPANY = [
     'uan-spijkerbosch', 'craig-ferguson', 'bert-haines', 'claire-hazledine',
     'irik-anderson', 'jake-neaves', 'rich-hatchett', 'steve-gallagher',
     'steve-kay', 'gary-clearwater', 'mark-taylor', 'mike-thurston',
-    'peter-laurenson', 'paul-robinson', 'jim-curry',
+    'peter-laurenson', 'paul-robertson', 'jim-curry',
 ];
 // Removed from the roster entirely (folder deleted if present).
 const REMOVED = ['glyn-lewers', 'james-the-rabbit-man'];
@@ -689,10 +689,10 @@ The ODT\'s preview of the 2010 show remembered it too: *"...the Remarkables Chri
         'customLink' => '',
         'customLinkLabel' => '',
     ],
-    'shaun-drader' => [
+    'sean-drader' => [
         'role' => 'Performer · Police Constable',
         'bio' => 'A Queenstown police constable and past member of the company, and living proof that the long arm of the law can manage a passable port de bras. Full bio coming soon.',
-        'metaDescription' => 'Shaun Drader, Remarkable Men\'s Ballet performer.',
+        'metaDescription' => 'Sean Drader, Remarkable Men\'s Ballet performer.',
         'customLink' => '',
         'customLinkLabel' => '',
     ],
@@ -711,7 +711,7 @@ Steve is the troupe\'s hype man, archivist and fixer: he finds the costume refer
     'jim-curry' => [
         'bio' => 'Known to the troupe as **CCJ**, and also as the Rabbit Man. The Arrowtown arm of the company: Jim was part of the six-man line-up for the troupe\'s Arrowtown Autumn Festival debut in 2025, dancing Claire Hazledine\'s routine to Vivaldi\'s *Autumn*.
 
-A few weeks out from the 2025 Christmas Show he lost an argument with a rabbit hole (fairy down!), and he danced the black swans anyway. Through his Arrowtown connections he also found the troupe a pair of ex-ballerina choreographers for Autumn Fest 2026. Please don\'t ask him what CCJ stands for.',
+A few weeks out from the 2025 Christmas Show he danced the black swans. Through his Arrowtown connections he also found the troupe a pair of ex-ballerina choreographers for Autumn Fest 2026. Please don\'t ask him what CCJ stands for.',
         'metaDescription' => 'Jim Curry, Remarkable Men\'s Ballet performer (Arrowtown 2025).',
     ],
     'claire-hazledine' => [
@@ -726,10 +726,10 @@ For Christmas 2025 she ran the weeknight rehearsals, made heaps of changes, prom
     'steve-gallagher' => [
         'bio' => 'Full name **Steven Michael Gallagher**, which is far too many names for one tutu. Current member of the company. Further details withheld pending legal advice. Full dossier coming soon.',
     ],
-    'paul-robinson' => [
+    'paul-robertson' => [
         'stageName' => 'Robbo',
         'bio' => 'Known to the troupe as **Robbo**. Current member of the company. Further details withheld pending legal advice. Full dossier coming soon.',
-        'metaDescription' => 'Paul "Robbo" Robinson, Remarkable Men\'s Ballet performer.',
+        'metaDescription' => 'Paul "Robbo" Robertson, Remarkable Men\'s Ballet performer.',
     ],
     'mike-thurston' => [
         'bio' => 'Known to the troupe as **Cookie**. Current member of the company. Further details withheld pending legal advice. Full dossier coming soon.',

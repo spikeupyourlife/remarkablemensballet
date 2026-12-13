@@ -1,0 +1,33 @@
+Title: Christmas Show 2026
+
+----
+
+Headline: Christmas Show 2026
+
+----
+
+Description:
+
+The 20th Queenstown Christmas Show, and our twentieth year in tutus (well, gold shirts this time). The full routine, front-on, plus the flying dresses getting some air over show weekend. More photos to come.
+
+----
+
+Showdate: 2026-12-06
+
+----
+
+Location: Queenstown
+
+----
+
+Featured: true
+
+----
+
+Cover:
+
+- 2026-show-gold-shirts.jpg
+
+----
+
+Showinlist: true

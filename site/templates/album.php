@@ -19,6 +19,7 @@
 
 <section class="album">
     <div class="album__inner">
+        <?php snippet('show-reel', ['album' => $page]) ?>
         <?php $images = $page->files()->template('image')->sortBy('takenAt', 'asc'); ?>
         <p class="album__count"><?= $images->count() ?> photos · click any to view</p>
         <div class="masonry" data-lightbox-group>
